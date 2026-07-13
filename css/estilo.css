@@ -1,0 +1,241 @@
+/* ============================================================
+   Lane Farma — estilo base
+   Identidade: azul royal + dourado (ver identidade/marca.md)
+   ============================================================ */
+
+:root {
+  --azul: #163C8C;
+  --azul-escuro: #0C275F;
+  --azul-claro: #EAF0FB;
+  --dourado: #F4B41A;
+  --dourado-escuro: #E0A00C;
+  --branco: #FFFFFF;
+  --texto: #1B2A4A;
+  --cinza: #5A6B85;
+  --borda: #E2E8F5;
+
+  --sombra: 0 8px 30px rgba(12, 39, 95, 0.08);
+  --sombra-forte: 0 14px 40px rgba(12, 39, 95, 0.16);
+  --raio: 16px;
+  --raio-sm: 10px;
+  --container: 1140px;
+
+  --fonte-titulo: "Fredoka", "Nunito", system-ui, sans-serif;
+  --fonte-corpo: "Nunito", system-ui, -apple-system, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--fonte-corpo);
+  color: var(--texto);
+  background: var(--branco);
+  line-height: 1.65;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: var(--fonte-titulo); color: var(--azul); line-height: 1.2; font-weight: 600; }
+a { color: var(--azul); text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--fonte-titulo); font-weight: 600; font-size: 1rem;
+  padding: 13px 26px; border-radius: 50px; border: 2px solid transparent;
+  cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+  white-space: nowrap;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-dourado { background: var(--dourado); color: var(--azul-escuro); box-shadow: 0 6px 18px rgba(244,180,26,.35); }
+.btn-dourado:hover { background: var(--dourado-escuro); }
+.btn-branco { background: var(--branco); color: var(--azul); }
+.btn-outline { background: transparent; color: var(--branco); border-color: rgba(255,255,255,.55); }
+.btn-outline:hover { background: rgba(255,255,255,.12); }
+
+/* ---------- Header ---------- */
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: #1B336F; /* mesmo azul do fundo da logo, pra encaixar sem emenda */
+  box-shadow: 0 2px 16px rgba(12,39,95,.18);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; }
+
+.logo-img { display: flex; align-items: center; }
+.logo-img img { height: 54px; width: auto; display: block; }
+
+.logo { display: flex; flex-direction: column; line-height: 1; }
+.logo-wordmark { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.7rem; letter-spacing: .3px; }
+.logo-wordmark .lane { color: var(--branco); }
+.logo-wordmark .farma { color: var(--dourado); }
+.logo-tag { font-size: .58rem; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,.75); font-weight: 700; margin-top: 2px; }
+.logo-tag .amarelo { color: var(--dourado); }
+
+.nav { display: flex; align-items: center; gap: 30px; }
+.nav a { color: rgba(255,255,255,.9); font-weight: 700; font-size: .98rem; transition: color .15s; }
+.nav a:hover { color: var(--dourado); }
+
+.menu-btn { display: none; background: none; border: 0; color: #fff; font-size: 1.7rem; cursor: pointer; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(160deg, var(--azul) 0%, var(--azul-escuro) 100%);
+  color: var(--branco); position: relative; overflow: hidden;
+  padding: 80px 0 90px;
+}
+.hero::after {
+  content: ""; position: absolute; right: -120px; top: -120px;
+  width: 420px; height: 420px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(244,180,26,.18), transparent 70%);
+}
+.hero-inner { max-width: 720px; position: relative; z-index: 1; }
+.hero h1 { color: var(--branco); font-size: clamp(2.1rem, 5vw, 3.4rem); margin-bottom: 18px; }
+.hero h1 .destaque { color: var(--dourado); }
+.hero p { font-size: 1.18rem; color: rgba(255,255,255,.88); margin-bottom: 30px; max-width: 560px; }
+.hero-acoes { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* busca */
+.busca-wrap { position: relative; max-width: 480px; margin-top: 34px; }
+.busca { display: flex; gap: 10px; }
+.busca input {
+  flex: 1; border: 0; border-radius: 50px; padding: 14px 22px;
+  font-family: var(--fonte-corpo); font-size: 1rem; color: var(--texto); width: 100%;
+}
+.busca input:focus { outline: 3px solid rgba(244,180,26,.5); }
+
+.busca-resultados {
+  position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 30;
+  list-style: none; margin: 0; padding: 6px;
+  background: var(--branco); border-radius: 14px; box-shadow: var(--sombra-forte);
+  max-height: 340px; overflow-y: auto;
+}
+.busca-resultados[hidden] { display: none; }
+.busca-resultados li { margin: 0; }
+.busca-resultados a {
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 14px; border-radius: 10px; color: var(--texto); font-weight: 700;
+}
+.busca-resultados a:hover, .busca-resultados a.ativo { background: var(--azul-claro); color: var(--azul); }
+.busca-resultados .emo { font-size: 1.3rem; }
+.busca-vazio { padding: 14px; color: var(--cinza); font-weight: 600; text-align: center; }
+
+/* ---------- Seções ---------- */
+.secao { padding: 78px 0; }
+.secao-clara { background: var(--azul-claro); }
+.secao-cabecalho { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+.secao-cabecalho .rotulo { color: var(--dourado-escuro); font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; font-size: .82rem; }
+.secao-cabecalho h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin: 8px 0 12px; }
+.secao-cabecalho p { color: var(--cinza); font-size: 1.08rem; }
+
+/* ---------- Grid de doenças ---------- */
+.grid-doencas { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.card-doenca {
+  background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio);
+  padding: 28px; box-shadow: var(--sombra); transition: transform .18s ease, box-shadow .18s ease;
+  display: flex; flex-direction: column;
+}
+.card-doenca:hover { transform: translateY(-5px); box-shadow: var(--sombra-forte); }
+.card-icone {
+  width: 56px; height: 56px; border-radius: 14px; background: var(--azul-claro);
+  display: flex; align-items: center; justify-content: center; font-size: 1.7rem; margin-bottom: 16px;
+}
+.card-doenca h3 { font-size: 1.28rem; margin-bottom: 8px; }
+.card-doenca p { color: var(--cinza); font-size: .98rem; margin-bottom: 18px; flex: 1; }
+.card-link { color: var(--azul); font-weight: 800; font-family: var(--fonte-titulo); display: inline-flex; align-items: center; gap: 6px; }
+.card-doenca:hover .card-link { color: var(--dourado-escuro); }
+
+/* ---------- Diferenciais ---------- */
+.grid-diferenciais { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; }
+.diferencial { text-align: center; }
+.diferencial .ic { font-size: 2.2rem; margin-bottom: 12px; }
+.diferencial h3 { font-size: 1.18rem; margin-bottom: 8px; }
+.diferencial p { color: var(--cinza); font-size: .98rem; }
+
+/* ---------- Sobre ---------- */
+.sobre-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+.sobre-texto h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 16px; }
+.sobre-texto p { color: var(--cinza); margin-bottom: 16px; }
+.sobre-visual {
+  background: linear-gradient(160deg, var(--azul), var(--azul-escuro));
+  border-radius: 24px; min-height: 300px; display: flex; align-items: center; justify-content: center;
+  color: #fff; text-align: center; padding: 40px; box-shadow: var(--sombra-forte);
+}
+.sobre-visual .grande { font-family: var(--fonte-titulo); font-size: 2rem; color: var(--dourado); }
+
+/* ---------- Faixa CTA ---------- */
+.faixa-cta { background: var(--dourado); color: var(--azul-escuro); text-align: center; padding: 60px 0; }
+.faixa-cta h2 { color: var(--azul-escuro); font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 10px; }
+.faixa-cta p { margin-bottom: 26px; font-size: 1.1rem; font-weight: 600; }
+
+/* ---------- Rodapé ---------- */
+.rodape { background: var(--azul-escuro); color: rgba(255,255,255,.82); padding: 60px 0 28px; }
+.rodape-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+.rodape h4 { color: #fff; margin-bottom: 16px; font-size: 1.1rem; }
+.rodape a { color: rgba(255,255,255,.82); }
+.rodape a:hover { color: var(--dourado); }
+.rodape ul { list-style: none; }
+.rodape li { margin-bottom: 9px; }
+.rodape .desc { max-width: 320px; font-size: .96rem; }
+.rodape-base { border-top: 1px solid rgba(255,255,255,.15); padding-top: 22px; text-align: center; font-size: .88rem; color: rgba(255,255,255,.6); }
+
+/* ---------- Página de doença ---------- */
+.doenca-hero { background: linear-gradient(160deg, var(--azul), var(--azul-escuro)); color: #fff; padding: 56px 0; }
+.breadcrumb { font-size: .9rem; color: rgba(255,255,255,.7); margin-bottom: 14px; }
+.breadcrumb a { color: rgba(255,255,255,.85); }
+.doenca-hero h1 { color: #fff; font-size: clamp(2rem, 4.5vw, 3rem); }
+.doenca-hero .lead { color: rgba(255,255,255,.88); margin-top: 12px; max-width: 640px; font-size: 1.12rem; }
+
+.doenca-layout { display: grid; grid-template-columns: 1fr 320px; gap: 48px; padding: 60px 0; }
+
+.bloco { margin-bottom: 40px; }
+.bloco h2 { font-size: 1.6rem; margin-bottom: 14px; display: flex; align-items: center; gap: 12px; }
+.bloco h2 .num {
+  width: 38px; height: 38px; border-radius: 10px; background: var(--dourado);
+  color: var(--azul-escuro); display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.05rem; flex-shrink: 0;
+}
+.bloco p { color: #35435f; margin-bottom: 12px; }
+.bloco ul { margin: 12px 0 12px 4px; padding-left: 22px; }
+.bloco li { margin-bottom: 8px; color: #35435f; }
+
+.aside-card { background: var(--azul-claro); border-radius: var(--raio); padding: 28px; position: sticky; top: 94px; }
+.aside-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+.aside-card p { color: var(--cinza); font-size: .96rem; margin-bottom: 18px; }
+.aside-card .btn { width: 100%; justify-content: center; }
+
+.aviso {
+  background: #FFF7E3; border: 1px solid #F3D888; border-radius: var(--raio-sm);
+  padding: 16px 20px; color: #7a5b12; font-size: .92rem; margin-top: 20px;
+}
+.aviso strong { color: #6a4e0d; }
+
+/* ---------- Utilidades ---------- */
+.centro { text-align: center; }
+.mt-32 { margin-top: 32px; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+  .sobre-grid, .doenca-layout { grid-template-columns: 1fr; }
+  .rodape-grid { grid-template-columns: 1fr 1fr; }
+  .aside-card { position: static; }
+}
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  .nav {
+    position: fixed; top: 74px; right: 0; left: 0;
+    background: #1B336F; flex-direction: column; gap: 0; align-items: stretch;
+    padding: 8px 0; box-shadow: 0 12px 24px rgba(0,0,0,.2);
+    transform: translateY(-140%); transition: transform .25s ease; z-index: 40;
+  }
+  .nav.aberto { transform: translateY(0); }
+  .nav a { padding: 14px 24px; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .menu-btn { display: block; }
+  .logo-img img { height: 42px; }
+  .secao { padding: 56px 0; }
+  .rodape-grid { grid-template-columns: 1fr; }
+}

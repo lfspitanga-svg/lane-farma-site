@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lane Farma — Sua saúde é o nosso mundo</title>
+  <meta name="description" content="Lane Farma: sua saúde é o nosso mundo. Conteúdo confiável sobre diabetes, hipertensão, colesterol e mais, com orientação farmacêutica de verdade." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilo.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-img" aria-label="Lane Farma - início">
+        <img src="img/logo.jpg" alt="Lane Farma — Sua saúde é o nosso mundo" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="#doencas">Doenças</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="https://wa.me/559984665318" class="btn btn-dourado" target="_blank" rel="noopener">💬 WhatsApp</a>
+      </nav>
+      <button class="menu-btn" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Sua saúde é <span class="destaque">o nosso mundo</span></h1>
+      <p>Mais que uma farmácia: um lugar pra entender melhor a sua saúde. Conteúdo confiável sobre as principais condições e orientação farmacêutica de gente que se importa.</p>
+      <div class="hero-acoes">
+        <a href="#doencas" class="btn btn-dourado">Ver condições de saúde</a>
+        <a href="https://wa.me/559984665318" class="btn btn-outline" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <div class="busca-wrap">
+        <div class="busca">
+          <input type="text" id="busca-doenca" placeholder="🔎 Busque por uma condição (ex: diabetes)" aria-label="Buscar condição de saúde" autocomplete="off" />
+        </div>
+        <ul id="busca-resultados" class="busca-resultados" hidden></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Doenças ===== -->
+  <section class="secao secao-clara" id="doencas">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <span class="rotulo">Conteúdo de saúde</span>
+        <h2>Entenda as principais condições</h2>
+        <p>Em cada página você encontra: o que é, sintomas, dicas do dia a dia e como conviver melhor — numa linguagem simples.</p>
+      </div>
+      <div class="grid-doencas">
+        <!-- CARDS:INICIO -->
+        <a href="doencas/gripe-resfriado.html" class="card-doenca" data-busca="gripe e resfriado gripe resfriado">
+          <div class="card-icone">🤧</div>
+          <h3>Gripe e resfriado</h3>
+          <p>A diferença entre os dois, como aliviar os sintomas e quando se cuidar melhor.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/dor-de-cabeca.html" class="card-doenca" data-busca="dor de cabeça dor de cabeca">
+          <div class="card-icone">🤕</div>
+          <h3>Dor de cabeça</h3>
+          <p>Causas mais comuns, o que ajuda a aliviar e quando merece atenção.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/febre.html" class="card-doenca" data-busca="febre febre">
+          <div class="card-icone">🌡️</div>
+          <h3>Febre</h3>
+          <p>O que a febre significa, como aliviar e quando procurar ajuda.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/dor-muscular.html" class="card-doenca" data-busca="dor muscular dor muscular">
+          <div class="card-icone">💪</div>
+          <h3>Dor muscular</h3>
+          <p>Por que os músculos doem e o que fazer pra aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/dor-nas-costas.html" class="card-doenca" data-busca="dor nas costas dor nas costas">
+          <div class="card-icone">🧍</div>
+          <h3>Dor nas costas</h3>
+          <p>Causas frequentes, alívio e como prevenir no dia a dia.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/alergias.html" class="card-doenca" data-busca="alergias alergias">
+          <div class="card-icone">🌾</div>
+          <h3>Alergias</h3>
+          <p>O que desencadeia, como reconhecer e como reduzir as crises.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/sinusite.html" class="card-doenca" data-busca="sinusite sinusite">
+          <div class="card-icone">😮‍💨</div>
+          <h3>Sinusite</h3>
+          <p>Inflamação dos seios da face: sintomas e como aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/rinite.html" class="card-doenca" data-busca="rinite rinite">
+          <div class="card-icone">🤧</div>
+          <h3>Rinite</h3>
+          <p>Nariz sempre irritado? Entenda a rinite e como controlar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/tosse.html" class="card-doenca" data-busca="tosse tosse">
+          <div class="card-icone">😷</div>
+          <h3>Tosse</h3>
+          <p>Seca ou com catarro: o que cada tipo indica e como aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/dor-de-garganta.html" class="card-doenca" data-busca="dor de garganta dor de garganta">
+          <div class="card-icone">🗣️</div>
+          <h3>Dor de garganta</h3>
+          <p>Causas, alívio e quando pode precisar de antibiótico.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/azia-refluxo.html" class="card-doenca" data-busca="azia e refluxo azia refluxo">
+          <div class="card-icone">🔥</div>
+          <h3>Azia e refluxo</h3>
+          <p>Aquela queimação no peito: causas e como evitar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/ma-digestao.html" class="card-doenca" data-busca="má digestão ma digestao">
+          <div class="card-icone">🍽️</div>
+          <h3>Má digestão</h3>
+          <p>Estômago pesado e desconforto após comer? Veja como melhorar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/constipacao.html" class="card-doenca" data-busca="constipação (prisão de ventre) constipacao">
+          <div class="card-icone">🚽</div>
+          <h3>Constipação (prisão de ventre)</h3>
+          <p>Intestino preso: o que ajuda a regular naturalmente.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/diarreia.html" class="card-doenca" data-busca="diarreia diarreia">
+          <div class="card-icone">💧</div>
+          <h3>Diarreia</h3>
+          <p>O mais importante é a hidratação. Veja os cuidados.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/enxaqueca.html" class="card-doenca" data-busca="enxaqueca enxaqueca">
+          <div class="card-icone">🌩️</div>
+          <h3>Enxaqueca</h3>
+          <p>Mais que uma dor de cabeça forte: entenda os gatilhos.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/insonia.html" class="card-doenca" data-busca="insônia insonia">
+          <div class="card-icone">😴</div>
+          <h3>Insônia</h3>
+          <p>Dificuldade pra dormir? Hábitos que ajudam a recuperar o sono.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/ansiedade.html" class="card-doenca" data-busca="ansiedade ansiedade">
+          <div class="card-icone">😰</div>
+          <h3>Ansiedade</h3>
+          <p>Quando a preocupação atrapalha o dia a dia — e o que ajuda.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/estresse.html" class="card-doenca" data-busca="estresse estresse">
+          <div class="card-icone">😣</div>
+          <h3>Estresse</h3>
+          <p>O corpo em alerta constante: como reconhecer e aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/cansaco.html" class="card-doenca" data-busca="cansaço excessivo cansaco">
+          <div class="card-icone">🥱</div>
+          <h3>Cansaço excessivo</h3>
+          <p>Sempre exausto? Veja causas comuns e o que investigar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/deficiencia-vitaminas.html" class="card-doenca" data-busca="deficiência de vitaminas deficiencia vitaminas">
+          <div class="card-icone">🍊</div>
+          <h3>Deficiência de vitaminas</h3>
+          <p>Sinais de que o corpo pode estar precisando de nutrientes.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/hipertensao.html" class="card-doenca" data-busca="hipertensão (pressão alta) hipertensao">
+          <div class="card-icone">❤️</div>
+          <h3>Hipertensão (pressão alta)</h3>
+          <p>A inimiga silenciosa: entenda a pressão alta e como controlar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/diabetes.html" class="card-doenca" data-busca="diabetes diabetes">
+          <div class="card-icone">🩸</div>
+          <h3>Diabetes</h3>
+          <p>Como controlar a glicose, reconhecer sinais e manter a rotina.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/colesterol.html" class="card-doenca" data-busca="colesterol alto colesterol">
+          <div class="card-icone">🫀</div>
+          <h3>Colesterol alto</h3>
+          <p>Entenda LDL e HDL e como a rotina faz diferença.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/obesidade.html" class="card-doenca" data-busca="obesidade obesidade">
+          <div class="card-icone">⚖️</div>
+          <h3>Obesidade</h3>
+          <p>Muito além do peso: uma condição de saúde que pede cuidado.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/dengue.html" class="card-doenca" data-busca="dengue dengue">
+          <div class="card-icone">🦟</div>
+          <h3>Dengue</h3>
+          <p>Transmitida pelo mosquito: sinais de alerta e cuidados.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/chikungunya.html" class="card-doenca" data-busca="chikungunya chikungunya">
+          <div class="card-icone">🦟</div>
+          <h3>Chikungunya</h3>
+          <p>Também do Aedes: a marca são as dores nas articulações.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/infeccao-urinaria.html" class="card-doenca" data-busca="infecção urinária infeccao urinaria">
+          <div class="card-icone">🚻</div>
+          <h3>Infecção urinária</h3>
+          <p>Ardência pra urinar e vontade constante: o que fazer.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/anemia.html" class="card-doenca" data-busca="anemia anemia">
+          <div class="card-icone">🩸</div>
+          <h3>Anemia</h3>
+          <p>Cansaço e palidez podem indicar falta de ferro no sangue.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/asma.html" class="card-doenca" data-busca="asma asma">
+          <div class="card-icone">🫁</div>
+          <h3>Asma</h3>
+          <p>Vias respiratórias sensíveis: como controlar e evitar crises.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/tpm.html" class="card-doenca" data-busca="tpm tpm">
+          <div class="card-icone">🌸</div>
+          <h3>TPM</h3>
+          <p>Tensão pré-menstrual: sintomas e o que ajuda a aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/colica-menstrual.html" class="card-doenca" data-busca="cólica menstrual colica menstrual">
+          <div class="card-icone">🌸</div>
+          <h3>Cólica menstrual</h3>
+          <p>Dor no período: causas e formas de aliviar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/menopausa.html" class="card-doenca" data-busca="menopausa menopausa">
+          <div class="card-icone">🌸</div>
+          <h3>Menopausa</h3>
+          <p>Uma nova fase: entenda as mudanças e como se cuidar.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/candidiase.html" class="card-doenca" data-busca="candidíase candidiase">
+          <div class="card-icone">🌸</div>
+          <h3>Candidíase</h3>
+          <p>Infecção por fungos: sintomas e cuidados.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+
+        <a href="doencas/gravidez.html" class="card-doenca" data-busca="cuidados durante a gravidez gravidez">
+          <div class="card-icone">🤰</div>
+          <h3>Cuidados durante a gravidez</h3>
+          <p>Orientações pra uma gestação mais tranquila e saudável.</p>
+          <span class="card-link">Saiba mais →</span>
+        </a>
+        <!-- CARDS:FIM -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Diferenciais ===== -->
+  <section class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <span class="rotulo">Por que a Lane Farma</span>
+        <h2>Cuidado que vai além do balcão</h2>
+      </div>
+      <div class="grid-diferenciais">
+        <div class="diferencial">
+          <div class="ic">👩‍⚕️</div>
+          <h3>Orientação farmacêutica</h3>
+          <p>Tire dúvidas sobre medicamentos e uso correto com quem entende.</p>
+        </div>
+        <div class="diferencial">
+          <div class="ic">🚚</div>
+          <h3>Entrega rápida</h3>
+          <p>Receba seus medicamentos em casa com agilidade e segurança.</p>
+        </div>
+        <div class="diferencial">
+          <div class="ic">💙</div>
+          <h3>Atendimento humano</h3>
+          <p>Gente de verdade pra te ouvir e ajudar no que você precisar.</p>
+        </div>
+        <div class="diferencial">
+          <div class="ic">📚</div>
+          <h3>Conteúdo confiável</h3>
+          <p>Informação de saúde clara pra você cuidar melhor de você e da família.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sobre ===== -->
+  <section class="secao secao-clara" id="sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-texto">
+        <span class="rotulo" style="color:var(--dourado-escuro);font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:.82rem;">Sobre nós</span>
+        <h2>Uma farmácia que cuida de perto</h2>
+        <p>Na Lane Farma, acreditamos que cuidar da saúde começa com informação e acolhimento. Por isso, além de medicamentos e produtos, oferecemos orientação e conteúdo pra você entender melhor o seu corpo.</p>
+        <p>Nosso compromisso é simples: estar do seu lado no dia a dia, porque a sua saúde é o nosso mundo.</p>
+        <a href="#contato" class="btn btn-dourado mt-32">Fale com a gente</a>
+      </div>
+      <div class="sobre-visual">
+        <div>
+          <div class="grande">+ cuidado</div>
+          <p style="margin-top:8px;color:rgba(255,255,255,.85)">Sua saúde é o nosso mundo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Faixa CTA ===== -->
+  <section class="faixa-cta" id="contato">
+    <div class="container">
+      <h2>Precisa de ajuda ou orientação?</h2>
+      <p>Fale com a Lane Farma agora mesmo pelo WhatsApp.</p>
+      <a href="https://wa.me/559984665318" class="btn btn-branco" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grid">
+        <div>
+          <span class="logo-wordmark" style="font-size:1.6rem;"><span class="lane">Lane</span><span class="farma">Farma</span></span>
+          <p class="desc" style="margin-top:12px;">Sua saúde é o nosso mundo. Cuidado, orientação e conteúdo confiável pra você e sua família.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="#doencas">Doenças</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato e horários</h4>
+          <ul>
+            <li>📍 Rua Alto da Cruz, 83</li>
+            <li>🕐 Seg a Sáb: 07h às 21h</li>
+            <li>🕐 Domingo: 07h–13h e 16h–21h</li>
+            <li>📞 <a href="tel:+559984665318">+55 99 8466-5318</a></li>
+            <li><a href="https://wa.me/559984665318" target="_blank" rel="noopener">💬 WhatsApp</a></li>
+            <li>📷 <a href="https://instagram.com/lane_farma" target="_blank" rel="noopener">@lane_farma</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        © 2026 Lane Farma. Todos os direitos reservados. · Conteúdo informativo, não substitui a avaliação de um médico ou farmacêutico.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
